@@ -53,10 +53,10 @@ export const projects: Project[] = [
     hardSkills: [
       { name: 'Docker', level: 4 },
       { name: 'Docker Compose', level: 4 },
-      { name: 'Python / Flask', level: 3 },
+      { name: 'Desenvolvimento back-end em Python (Flask)', level: 3 },
       { name: 'Linux e Raspberry Pi', level: 3 },
       { name: 'MySQL', level: 2 },
-      { name: 'Pandas e Plotly', level: 2 },
+      { name: 'Análise e visualização de dados (Pandas, Plotly)', level: 2 },
     ],
     softSkills: [
       {
@@ -114,12 +114,12 @@ export const projects: Project[] = [
       'Criei os Dockerfiles do back-end e do front-end para padronizar a execução da aplicação em qualquer ambiente.',
     ],
     hardSkills: [
-      { name: 'Node.js / Express', level: 4 },
+      { name: 'Desenvolvimento de APIs REST (Node.js / Express)', level: 4 },
       { name: 'TypeScript', level: 4 },
       { name: 'Modelagem de banco relacional / MySQL', level: 4 },
-      { name: 'Sequelize (ORM)', level: 3 },
+      { name: 'Mapeamento objeto-relacional (Sequelize)', level: 3 },
       { name: 'Autenticação com JWT', level: 3 },
-      { name: 'React', level: 3 },
+      { name: 'Desenvolvimento de interfaces web (React)', level: 3 },
       { name: 'Docker', level: 3 },
       { name: 'WebSocket', level: 2 },
     ],
@@ -184,10 +184,10 @@ export const projects: Project[] = [
       'Dockerizei a aplicação, criando os Dockerfiles de cada microsserviço e o Docker Compose que sobe todos os serviços e o banco de dados com suas dependências e configurações, permitindo executar o ambiente completo com um único comando.',
     ],
     hardSkills: [
-      { name: 'Java / Spring Boot', level: 4 },
+      { name: 'Desenvolvimento back-end em Java (Spring Boot)', level: 4 },
       { name: 'Arquitetura de microsserviços', level: 4 },
       { name: 'Geração de PDF (HTML → PDF)', level: 4 },
-      { name: 'Next.js / React', level: 3 },
+      { name: 'Desenvolvimento de interfaces web (Next.js / React)', level: 3 },
       { name: 'TypeScript', level: 4 },
       { name: 'MySQL', level: 3 },
       { name: 'Docker Compose', level: 4 },
@@ -341,7 +341,7 @@ export const projects: Project[] = [
       'Desenvolvi o pipeline de caso jurídico, base para a geração da minuta de petição inicial.',
     ],
     hardSkills: [
-      { name: 'NestJS / TypeScript', level: 4 },
+      { name: 'Desenvolvimento de APIs back-end (NestJS / TypeScript)', level: 4 },
       { name: 'Processamento de Linguagem Natural', level: 3 },
       { name: 'Embeddings e busca vetorial (pgvector)', level: 3 },
       { name: 'RAG (Retrieval-Augmented Generation)', level: 3 },
@@ -422,7 +422,7 @@ export const projects: Project[] = [
       { name: 'Classificação de intenções', level: 4 },
       { name: 'Construção de corpus', level: 4 },
       { name: 'Embeddings e busca semântica (pgvector)', level: 4 },
-      { name: 'Python / Django REST Framework', level: 4 },
+      { name: 'Desenvolvimento de APIs REST (Python / Django REST Framework)', level: 4 },
       { name: 'Testes automatizados (pytest)', level: 3 },
       { name: 'Docker / CI com GitHub Actions', level: 4 },
     ],
@@ -532,7 +532,7 @@ export const projects: Project[] = [
       'Contribuí para a adoção de uma cultura de testes automatizados e de entrega contínua no projeto.',
     ],
     hardSkills: [
-      { name: 'Python / Django', level: 4 },
+      { name: 'Desenvolvimento back-end em Python (Django)', level: 4 },
       { name: 'Manutenção de sistemas legados', level: 4 },
       { name: 'Atualização de frameworks e dependências', level: 3 },
       { name: 'Testes automatizados', level: 3 },
@@ -587,9 +587,9 @@ export const projects: Project[] = [
       'Treinei estagiários, orientando-os no código do projeto, nas boas práticas adotadas e no fluxo de trabalho do time.',
     ],
     hardSkills: [
-      { name: 'Python / Django', level: 4 },
-      { name: 'React', level: 4 },
-      { name: 'Electron', level: 3 },
+      { name: 'Desenvolvimento back-end em Python (Django)', level: 4 },
+      { name: 'Desenvolvimento de interfaces web (React)', level: 4 },
+      { name: 'Aplicações desktop multiplataforma (Electron)', level: 3 },
       { name: 'Boas práticas e qualidade de código', level: 4 },
       { name: 'Pipelines de testes (CI)', level: 4 },
       { name: 'Git flow: padrões de branch, commit e merge', level: 4 },
@@ -637,7 +637,7 @@ export const projects: Project[] = [
       'Adaptei os controles para toque, gerei a build Android e publiquei o jogo na Google Play Store.',
     ],
     hardSkills: [
-      { name: 'Unity', level: 4 },
+      { name: 'Desenvolvimento de jogos (Unity)', level: 4 },
       { name: 'C#', level: 3 },
       { name: 'Desenvolvimento mobile (Android)', level: 3 },
       { name: 'Publicação na Google Play Store', level: 3 },
@@ -680,7 +680,7 @@ export const projects: Project[] = [
       'Integrei ao jogo os sprites, a arte e as músicas produzidos pelos demais integrantes da equipe.',
     ],
     hardSkills: [
-      { name: 'GameMaker / GML', level: 3 },
+      { name: 'Desenvolvimento de jogos 2D (GameMaker / GML)', level: 3 },
       { name: 'Lógica de programação de jogos', level: 3 },
     ],
     softSkills: [

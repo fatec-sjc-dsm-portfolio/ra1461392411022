@@ -4,10 +4,10 @@ import type { Profile } from './types'
 // salve-a como public/profile.jpg (ou altere o caminho abaixo).
 export const profile: Profile = {
   fullName: 'Eric Lourenço Mendes da Silva',
-  headline: 'Especialista em Django em formação',
+  headline: 'Desenvolvedor de Software Full Stack',
   photo: 'profile.jpg',
   about:
-    'Desenvolvedor Full Stack em formação, apaixonado por criar soluções web robustas e escaláveis. Atuo com foco em Python, Django e React, sempre buscando boas práticas e arquiteturas limpas.',
+    'Desenvolvedor Full Stack em formação, apaixonado por criar soluções robustas e escaláveis de ponta a ponta. Atuo com arquitetura de software, desenvolvimento de APIs e interfaces, automação de entrega (CI/CD) e Processamento de Linguagem Natural, sempre buscando boas práticas, qualidade de código e arquiteturas limpas, independentemente da tecnologia adotada.',
   education: [
     {
       course: 'Desenvolvimento de Software Multiplataforma',
